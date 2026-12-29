@@ -12,3 +12,5 @@ Android 7 ve üzeri gerekir.
 ---
 
 Taş duvar ve altın Nike heykeli: "LPC Ancient Rome Architecture", Wolthera van Hövell tot Westerflier; özgün duvarlar Lanea Zimmerman (Sharm). Lisans [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), kırpıldı. Gladyatör, ekipman, aslan, gemi ve kamp görselleri: PointClair, IMPERIVM ücretsiz örnekleri.
+
+Music: Adapted from "Kingdom Come - Premium Medieval & Fantasy Soundtrack Pack" by Alenia Studios ([https://alenia-studios.itch.io](https://alenia-studios.itch.io)) — Licensed under CC BY 4.0 ([https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/)) with additional restrictions by the author.
