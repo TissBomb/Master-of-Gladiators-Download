@@ -9,6 +9,13 @@ Antik Roma'da kendi gladyatör okulunu yönet, köle pazarından savaşçılar a
 
 Android 7 ve üzeri gerekir.
 
+## [Bilgisayar için indir (ZIP, yaklaşık 21 MB)](https://github.com/TissBomb/master-of-gladiators-download/raw/main/MasterOfGladiators-PC.zip)
+
+1. İnen zip dosyasını klasöre çıkar.
+2. "Master Of Gladiators.html" dosyasına çift tıkla, oyun tarayıcıda açılır.
+
+Windows, Mac ve Linux. Kurulum gerekmez.
+
 ---
 
 Taş duvar ve altın Nike heykeli: "LPC Ancient Rome Architecture", Wolthera van Hövell tot Westerflier; özgün duvarlar Lanea Zimmerman (Sharm). Lisans [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), kırpıldı. Gladyatör, ekipman, aslan, gemi ve kamp görselleri: PointClair, IMPERIVM ücretsiz örnekleri.
