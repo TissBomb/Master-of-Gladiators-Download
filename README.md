@@ -2,14 +2,19 @@
 
 Antik Roma'da kendi gladyatör okulunu yönet, köle pazarından savaşçılar al ve onları arenanın efsanelerine dönüştür. Onları eğit, kılıç, mızrak, balta, kalkan, zırh, pelerin ve takılarla donat, ardından 1v1, 2v2 veya 3v3 dövüşlere sür. Ligde dört rakibi devirip şampiyonun karşısına çık, gladyatörlerine özgürlüklerini kazandır. Rakibini önceden incele ve dövüşçünü iyi seç, çünkü arenada kol da bacak da kaybedilir, ölümüne maçlarda ise kafa bile gider. Piksel piksel işlenmiş bu kanlı dünyada şan da kayıp da senin kararlarına bağlı.
 
-## 1.4.2'de neler yeni
+## 1.4.3'te neler yeni
 
-- **Altın ver, kalsın:** Özgürlük isteyen gladyatör altınla 10 arena maçı daha kalır, sadakati düşmez. Bedel her yenilemede artar.
-- **Daha hızlı seviye:** Tüm dövüşler daha çok XP verir, arena kartlarında da görünür.
-- **Görevler:** Hepsi XP ve altın verir, yiyecek ve iksir de çıkabilir. Yeni: üzüm, bal peteği, av güveci.
-- **Köle pazarı:** 5 dakikada bir ücretsiz yenilenir.
-- **Ölümüne dövüş:** Altın 2 katı.
-- **Dengeli rakipler:** Güçleri gladyatörünün statlarına ve eşyalarına göre ayarlanır.
+- **Ludus olayları:** Okulunda ara sıra bir olay çıkar, kararı sen verirsin: kasadan çalınan para, avluda kavga, rüşvet teklifi, evden gelen mektup ve daha fazlası. Bazı kararların sonucu sonradan geri döner.
+- **Canlı avlu:** Gladyatörler birbirine laf atar. Kapıya gelen köpeği sahiplenirsen avluda gezer.
+- **Dükkan:** Tezgâhta 6 yerine 12 ürün var.
+- **Dövüş sonucu:** Sonuç kartı içeriğine göre uzar.
+
+## 1.4.2'de gelenler
+
+- Özgürlük isteyen gladyatörü altınla 10 maç daha tutma
+- Tüm dövüşlerden daha çok XP, görevlerden XP, altın ve yiyecek
+- 5 dakikada bir yenilenen köle pazarı
+- Gladyatörüne göre güçlenen rakipler, 2 kat altınlı ölümüne dövüş
 
 Eski kaydın açılır, ilerlemen ve eşyaların durur.
 
