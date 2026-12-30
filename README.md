@@ -2,14 +2,14 @@
 
 Antik Roma'da kendi gladyatör okulunu yönet, köle pazarından savaşçılar al ve onları arenanın efsanelerine dönüştür. Onları eğit, kılıç, mızrak, balta, kalkan, zırh, pelerin ve takılarla donat, ardından 1v1, 2v2 veya 3v3 dövüşlere sür. Ligde dört rakibi devirip şampiyonun karşısına çık, gladyatörlerine özgürlüklerini kazandır. Rakibini önceden incele ve dövüşçünü iyi seç, çünkü arenada kol da bacak da kaybedilir, ölümüne maçlarda ise kafa bile gider. Piksel piksel işlenmiş bu kanlı dünyada şan da kayıp da senin kararlarına bağlı.
 
-## 1.4.1'de neler yeni
+## 1.4.2'de neler yeni
 
-- **Daha çok dövüş:** Her zorlukta 3 hak, 2 dakikada geri dolar. Enerji sınırı 40.
-- **6 yeni dövüş türü:** hayvan avı, kurallı dövüş, eşitsiz dövüş, dayanma, turnuva ve antrenman.
-- **Yeni lig:** Her arenada dört rakip ve bir şampiyon. Kazanma şansını dövüşten önce görürsün.
-- **Takım dövüşü:** Rakibi düşen dövüşçü hemen yenisine saldırır.
-- **Yeni eşyalar:** Onlarca silah, zırh ve takı, yeni yiyecek ve iksirler; pelerin, yüzük ve muska yuvaları.
-- **60 yuvalı çanta**, türe göre süzme ve altınla iyileştiren hekim.
+- **Altın ver, kalsın:** Özgürlük isteyen gladyatör altınla 10 arena maçı daha kalır, sadakati düşmez. Bedel her yenilemede artar.
+- **Daha hızlı seviye:** Tüm dövüşler daha çok XP verir, arena kartlarında da görünür.
+- **Görevler:** Hepsi XP ve altın verir, yiyecek ve iksir de çıkabilir. Yeni: üzüm, bal peteği, av güveci.
+- **Köle pazarı:** 5 dakikada bir ücretsiz yenilenir.
+- **Ölümüne dövüş:** Altın 2 katı.
+- **Dengeli rakipler:** Güçleri gladyatörünün statlarına ve eşyalarına göre ayarlanır.
 
 Eski kaydın açılır, ilerlemen ve eşyaların durur.
 
