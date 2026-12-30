@@ -2,7 +2,7 @@
 
 Antik Roma'da kendi gladyatör okulunu yönet, köle pazarından savaşçılar al ve onları arenanın efsanelerine dönüştür. Onları eğit, kılıç, mızrak, balta, kalkan, zırh, pelerin ve takılarla donat, ardından 1v1, 2v2 veya 3v3 dövüşlere sür. Ligde dört rakibi devirip şampiyonun karşısına çık, gladyatörlerine özgürlüklerini kazandır. Rakibini önceden incele ve dövüşçünü iyi seç, çünkü arenada kol da bacak da kaybedilir, ölümüne maçlarda ise kafa bile gider. Piksel piksel işlenmiş bu kanlı dünyada şan da kayıp da senin kararlarına bağlı.
 
-## 1.5'te neler yeni
+## 1.4.1'de neler yeni
 
 - **Daha çok dövüş:** Her zorlukta 3 hak, 2 dakikada geri dolar. Enerji sınırı 40.
 - **6 yeni dövüş türü:** hayvan avı, kurallı dövüş, eşitsiz dövüş, dayanma, turnuva ve antrenman.
