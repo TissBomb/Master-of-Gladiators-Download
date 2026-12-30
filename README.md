@@ -6,6 +6,7 @@ Antik Roma'da kendi gladyatör okulunu yönet, köle pazarından savaşçılar a
 
 - **Ün:** Gladyatörlerin kazandıkça ünlenir. Çaylaktan Efsaneye 6 derece var, her derece kazandığı altını artırır.
 - **Gösteri maçı:** Antrenmanın yerine geldi. İki gladyatörün teslime kadar dövüşür, canları gider, ikisi de XP alır. Ne kadar ünlülerse gişe o kadar büyür.
+- **Daha adil yenilgi:** Çok altın biriktirdiğinde arenada kaybetmek artık eskisi kadar pahalı değil.
 
 ## 1.4.3'te gelenler
 
