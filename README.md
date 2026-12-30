@@ -2,7 +2,16 @@
 
 Antik Roma'da kendi gladyatör okulunu yönet, köle pazarından savaşçılar al ve onları arenanın efsanelerine dönüştür. Onları eğit, kılıç, mızrak, balta, kalkan, zırh, pelerin ve takılarla donat, ardından 1v1, 2v2 veya 3v3 dövüşlere sür. Ligde dört rakibi devirip şampiyonun karşısına çık, gladyatörlerine özgürlüklerini kazandır. Rakibini önceden incele ve dövüşçünü iyi seç, çünkü arenada kol da bacak da kaybedilir, ölümüne maçlarda ise kafa bile gider. Piksel piksel işlenmiş bu kanlı dünyada şan da kayıp da senin kararlarına bağlı.
 
-## 1.4.4'te neler yeni
+## 1.4.5: hata düzeltmesi
+
+- **Görünmeyen görseller:** Gömülü resimleri engelleyen uygulamalarda simgeler ve sahneler boş kalıyordu. Oyun artık bunu fark edip resimleri kendisi çiziyor.
+- **Atla:** "Anında" seçeneğinin yerine İzle / Atla geldi. Atla dövüşü geçer ama bekleme sürelerini artık silmez.
+- **Şeref harcanabiliyor:** Ludus yapıları (heykel, revir, talim alanı, hamam) ve şölen eklendi.
+- **Enerji:** Arena hakkın bitince enerjiyle beklemeden dövüşebilirsin.
+- **Ucuz yiyecek:** Yiyecek ve enerji iksiri fiyatları düşürüldü.
+- Oyuncuya gerekmeyen test düğmesi kaldırıldı.
+
+## 1.4.4'te gelenler
 
 - **Ün:** Gladyatörlerin kazandıkça ünlenir. Çaylaktan Efsaneye 6 derece var, her derece kazandığı altını artırır.
 - **Gösteri maçı:** Antrenmanın yerine geldi. İki gladyatörün teslime kadar dövüşür, canları gider, ikisi de XP alır. Ne kadar ünlülerse gişe o kadar büyür.
